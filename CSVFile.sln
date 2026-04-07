@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSVFile", "CSVFile\CSVFile.csproj", "{44AFFB2A-3A45-4191-9CD1-F6FB18C111CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44AFFB2A-3A45-4191-9CD1-F6FB18C111CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44AFFB2A-3A45-4191-9CD1-F6FB18C111CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44AFFB2A-3A45-4191-9CD1-F6FB18C111CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44AFFB2A-3A45-4191-9CD1-F6FB18C111CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E7EE0795-D7A0-4E5F-9B63-A8E48C745FA9}
+	EndGlobalSection
+EndGlobal
